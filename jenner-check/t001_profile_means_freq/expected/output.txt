@@ -1,0 +1,269 @@
+                                                   The Jenner System                06:14 Monday, December 7, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.BANKCUSTOMER      Observations          80
+                          Member Type          DATA                   Variables             13
+                          Engine               PARQUET                Indexes               0
+                          Created              12/07/2026 06:14:17    Deleted Observations  0
+                          Last Modified        12/07/2026 06:14:17    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                               Engine/Host Dependent Information
+
+Filename           /tmp/work/r_4c9c19b4e4b74877a6b73e38970254ec/work/f29cb17e-97fe-424f-b970-8b98334e2754/bankcustomer.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14867330
+Access Permission  rw-r--r--
+File Size (bytes)  9350
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              3    AcctAge     Num       8
+                                              4    Age         Num       8
+                                              1    Branch      Char      3
+                                             10    CC          Num       8
+                                             11    CCPurc      Num       8
+                                             13    Checks      Num       8
+                                              6    CRScore     Num       8
+                                              2    DDA         Num       8
+                                              5    Income      Num       8
+                                              8    LOC         Num       8
+                                              9    MTG         Num       8
+                                              7    NSF         Num       8
+                                             12    Teller      Num       8
+
+
+                                                   The Jenner System                06:14 Monday, December 7, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.BANKCUSTOMER      Observations          80
+                          Member Type          DATA                   Variables             13
+                          Engine               PARQUET                Indexes               0
+                          Created              12/07/2026 06:14:17    Deleted Observations  0
+                          Last Modified        12/07/2026 06:14:17    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                               Engine/Host Dependent Information
+
+Filename           /tmp/work/r_4c9c19b4e4b74877a6b73e38970254ec/work/f29cb17e-97fe-424f-b970-8b98334e2754/bankcustomer.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14867330
+Access Permission  rw-r--r--
+File Size (bytes)  9350
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              3    AcctAge     Num       8
+                                              4    Age         Num       8
+                                              1    Branch      Char      3
+                                             10    CC          Num       8
+                                             11    CCPurc      Num       8
+                                             13    Checks      Num       8
+                                              6    CRScore     Num       8
+                                              2    DDA         Num       8
+                                              5    Income      Num       8
+                                              8    LOC         Num       8
+                                              9    MTG         Num       8
+                                              7    NSF         Num       8
+                                             12    Teller      Num       8
+
+
+                                                   The Jenner System                06:14 Monday, December 7, 2026     3
+
+                                                 The CONTENTS Procedure
+
+                                              Variables in Creation Order
+
+                       Branch DDA AcctAge Age Income CRScore NSF LOC MTG CC CCPurc Teller Checks
+
+
+                                                   The Jenner System                06:14 Monday, December 7, 2026     4
+
+                           Acct
+   Obs    Branch    DDA     Age    Age    Income    CRScore    NSF    LOC    MTG    CC    CCPurc    Teller    Checks
+
+     1      B2       1      1.0     29       18       539       0      0      0      1       1         3         5
+     2      B3       1      1.7     42       35       568       0      0      0      1       2         6        10
+     3      B4       1      2.4     55       52       597       0      0      0      0       3         9        15
+     4      B5       0      3.1     68       69       626       0      1      0      1       4        12        20
+     5      B6       1      3.8     81       86       655       0      0      0      1       5        15        25
+     6      B7       1      4.5     94      103       684       0      0      1      0       0        18        30
+     7      B8       0      5.2     28        .       713       0      0      0      1       1        21        35
+     8      B1       1      5.9     41       11       742       0      1      0      1       2         2        40
+     9      B2       1      6.6      .       28       771       0      0      0      0       3         5        45
+    10      B3       1      7.3     67       45       800       0      0      0      .       4         8         0
+    11      B4       0       .      80       62       519       0      0      0      1       5        11         5
+    12      B5       1      8.7     93       79       548       1      1      1      0       0        14        10
+    13      B6       1      9.4     27       96       577       0      0      0      1       1        17        15
+    14      B7       0     10.1     40        .       606       0      0      0      1       2        20        20
+    15      B8       1     10.8     53        4       635       0      0      0      0       3         1        25
+    16      B1       1     11.5     66       21       664       0      1      0      1       4         4        30
+    17      B2       1     12.2     79       38       693       0      0      0      1       5         7        35
+    18      B3       0     12.9      .       55       722       0      0      1      0       0        10        40
+    19      B4       1     13.6     26       72       751       0      0      0      1       1        13        45
+    20      B5       1     14.3     39       89       780       0      1      0      .       2        16         0
+    21      B6       1     15.0     52        .       809       0      0      0      0       3        19         5
+    22      B7       1       .      65      123       528       0      0      0      1       4         0        10
+    23      B8       1     16.4     78       14       557       0      0      0      1       5         3        15
+    24      B1       1     17.1     91       31       586       1      1      1      0       0         6        20
+    25      B2       1     17.8     25       48       615       0      0      0      1       1         9        25
+    26      B3       1     18.5     38       65       644       0      0      0      1       2        12        30
+    27      B4       1      0.7      .       82       673       0      0      0      0       3        15        35
+    28      B5       0      1.4     64        .       702       0      1      0      1       4        18        40
+    29      B6       1      2.1     77      116       731       0      0      0      1       5        21        45
+    30      B7       1      2.8     90        7       760       0      0      1      .       0         2         0
+    31      B8       1      3.5     24       24       789       0      0      0      1       1         5         5
+    32      B1       0      4.2     37       41       818       0      1      0      1       2         8        10
+    33      B2       1       .      50       58       537       0      0      0      0       3        11        15
+    34      B3       1      5.6     63       75       566       0      0      0      1       4        14        20
+    35      B4       0      6.3     76        .       595       0      0      0      1       5        17        25
+    36      B5       1      7.0      .      109       624       1      1      1      0       0        20        30
+    37      B6       1      7.7     23      126       653       0      0      0      1       1         1        35
+    38      B7       1      8.4     36       17       682       0      0      0      1       2         4        40
+    39      B8       0      9.1     49       34       711       0      0      0      0       3         7        45
+    40      B1       1      9.8     62       51       740       0      1      0      .       4        10         0
+    41      B2       1     10.5     75       68       769       0      0      0      1       5        13         5
+    42      B3       0     11.2     88        .       798       0      0      1      0       0        16        10
+    43      B4       1     11.9     22      102       517       0      0      0      1       1        19        15
+    44      B5       1       .      35      119       546       0      1      0      1       2         0        20
+    45      B6       1     13.3      .       10       575       0      0      0      0       3         3        25
+    46      B7       0     14.0     61       27       604       0      0      0      1       4         6        30
+    47      B8       1     14.7     74       44       633       0      0      0      1       5         9        35
+    48      B1       1     15.4     87       61       662       1      1      1      0       0        12        40
+    49      B2       1     16.1     21        .       691       0      0      0      1       1        15        45
+    50      B3       1     16.8     34       95       720       0      0      0      .       2        18         0
+    51      B4       1     17.5     47      112       749       0      0      0      0       3        21         5
+    52      B5       1     18.2     60        3       778       0      1      0      1       4         2        10
+    53      B6       1      0.4     73       20       807       0      0      0      1       5         5        15
+    54      B7       1      1.1      .       37       526       0      0      1      0       0         8        20
+    55      B8       1       .      20       54       555       0      0      0      1       1        11        25
+    56      B1       0      2.5     33        .       584       0      1      0      1       2        14        30
+    57      B2       1      3.2     46       88       613       0      0      0      0       3        17        35
+    58      B3       1      3.9     59      105       642       0      0      0      1       4        20        40
+    59      B4       1      4.6     72      122       671       0      0      0      1       5         1        45
+    60      B5       0      5.3     85       13       700       1      1      1      .       0         4         0
+    61      B6       1      6.0     19       30       729       0      0      0      1       1         7         5
+    62      B7       1      6.7     32       47       758       0      0      0      1       2        10        10
+    63      B8       0      7.4      .        .       787       0      0      0      0       3        13        15
+    64      B1       1      8.1     58       81       816       0      1      0      1       4        16        20
+    65      B2       1      8.8     71       98       535       0      0      0      1       5        19        25
+    66      B3       1       .      84      115       564       0      0      1      0       0         0        30
+    67      B4       0     10.2     18        6       593       0      0      0      1       1         3        35
+    68      B5       1     10.9     31       23       622       0      1      0      1       2         6        40
+    69      B6       1     11.6     44       40       651       0      0      0      0       3         9        45
+    70      B7       0     12.3     57        .       680       0      0      0      .       4        12         0
+    71      B8       1     13.0     70       74       709       0      0      0      1       5        15         5
+    72      B1       1     13.7      .       91       738       1      1      1      0       0        18        10
+    73      B2       1     14.4     17      108       767       0      0      0      1       1        21        15
+    74      B3       0     15.1     30      125       796       0      0      0      1       2         2        20
+    75      B4       1     15.8     43       16       515       0      0      0      0       3         5        25
+    76      B5       1     16.5     56       33       544       0      1      0      1       4         8        30
+    77      B6       1       .      69        .       573       0      0      0      1       5        11        35
+    78      B7       1     17.9     82       67       602       0      0      1      0       0        14        40
+    79      B8       1     18.6     16       84       631       0      0      0      1       1        17        45
+    80      B1       1      0.8     29      101       660       0      1      0      .       2        20         0
+
+
+                                             DUPLICATE VALUES IN THE DATASET        06:14 Monday, December 7, 2026     5
+
+                                                  The MEANS Procedure
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     DDA         80            0.79            0.41            0.00            1.00
+                     AcctAge     73            9.41            5.43            0.40           18.60
+                     Age         72           53.14           22.85           16.00           94.00
+                     Income      69           60.91           36.77            3.00          126.00
+                     CRScore     80          661.50           89.26          515.00          818.00
+                     NSF         80            0.08            0.27            0.00            1.00
+                     LOC         80            0.25            0.44            0.00            1.00
+                     MTG         80            0.16            0.37            0.00            1.00
+                     CC          72            0.67            0.47            0.00            1.00
+                     CCPurc      80            2.48            1.71            0.00            5.00
+                     Teller      80           10.68            6.34            0.00           21.00
+                     Checks      80           22.50           14.45            0.00           45.00
+                     ------------------------------------------------------------------------------
+
+
+                                             DUPLICATE VALUES IN THE DATASET        06:14 Monday, December 7, 2026     6
+
+                                                  The MEANS Procedure
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     DDA         80       0.7875000       0.4116577       0.0000000       1.0000000
+                     AcctAge     73       9.4082192       5.4295936       0.4000000      18.6000000
+                     Age         72      53.1388889      22.8499734      16.0000000      94.0000000
+                     Income      69      60.9130435      36.7658486       3.0000000     126.0000000
+                     CRScore     80     661.5000000      89.2613855     515.0000000     818.0000000
+                     NSF         80       0.0750000       0.2650531       0.0000000       1.0000000
+                     LOC         80       0.2500000       0.4357447       0.0000000       1.0000000
+                     MTG         80       0.1625000       0.3712364       0.0000000       1.0000000
+                     CC          72       0.6666667       0.4747127       0.0000000       1.0000000
+                     CCPurc      80       2.4750000       1.7060948       0.0000000       5.0000000
+                     Teller      80      10.6750000       6.3400974       0.0000000      21.0000000
+                     Checks      80      22.5000000      14.4520158       0.0000000      45.0000000
+                     ------------------------------------------------------------------------------
+
+
+                                             DUPLICATE VALUES IN THE DATASET        06:14 Monday, December 7, 2026     7
+
+Obs _TYPE_ _FREQ_ _STAT_   DDA   AcctAge   Age    Income CRScore   NSF     LOC     MTG      CC    CCPurc  Teller  Checks
+
+ 1     0     80    N     80.0000 73.0000 72.0000  69.000  80.000 80.0000 80.0000 80.0000 72.0000 80.0000 80.0000 80.0000
+ 2     0     80    MIN    0.0000  0.4000 16.0000   3.000 515.000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+ 3     0     80    MAX    1.0000 18.6000 94.0000 126.000 818.000  1.0000  1.0000  1.0000  1.0000  5.0000 21.0000 45.0000
+ 4     0     80    MEAN   0.7875  9.4082 53.1389  60.913 661.500  0.0750  0.2500  0.1625  0.6667  2.4750 10.6750 22.5000
+ 5     0     80    STD    0.4117  5.4296 22.8500  36.766  89.261  0.2651  0.4357  0.3712  0.4747  1.7061  6.3401 14.4520
+
+
+                                             DUPLICATE VALUES IN THE DATASET        06:14 Monday, December 7, 2026     8
+
+                                                  The MEANS Procedure
+
+     Variable   N  N Miss       Minimum        Median       Maximum       Std Dev  Coeff of Variation     Lower 95%
+                                                                                                        CL for Mean
+     --------------------------------------------------------------------------------------------------------------
+     AcctAge   73       7          0.40          9.40         18.60          5.43               57.71          8.14
+     Age       72       8         16.00         54.00         94.00         22.85               43.00         47.77
+     Income    69      11          3.00         58.00        126.00         36.77               60.36         52.08
+     CRScore   80       0        515.00        657.50        818.00         89.26               13.49        641.64
+     --------------------------------------------------------------------------------------------------------------
+
+                                                 Variable     Upper 95%
+                                                            CL for Mean
+                                                 ----------------------
+                                                 AcctAge          10.68
+                                                 Age              58.51
+                                                 Income           69.75
+                                                 CRScore         681.36
+                                                 ----------------------
+
+
+                                             DUPLICATE VALUES IN THE DATASET        06:14 Monday, December 7, 2026     9
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                                DDA    Frequency     Percent     Frequency      Percent
+                                --------------------------------------------------------
+                                  0          17       21.25            17        21.25
+                                  1          63       78.75            80       100.00

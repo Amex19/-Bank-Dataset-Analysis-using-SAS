@@ -1,0 +1,11 @@
+                                                   The Jenner System                06:14 Monday, December 7, 2026     1
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : AcctAge
+
+                              N    N Miss       25th Pctl       75th Pctl    Quartile Range
+                             --------------------------------------------------------------
+                             80         0            5.25           13.65              8.40
+                             --------------------------------------------------------------
+

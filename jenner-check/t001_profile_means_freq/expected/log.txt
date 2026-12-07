@@ -1,0 +1,126 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Sample rows standing in for Bank.Bankcustomer (the original reads it through
+4             libname Bank on a local Windows path). Same variable names as the project. */
+5          data Bankcustomer;
+6            length Branch $3;
+7            do i = 1 to 80;
+8              DDA     = (mod(i*i+3*i,7) ne 0 or mod(i,4) = 1);
+9              AcctAge = round(0.3 + mod(i*7,185)/10, 0.1);
+10             if mod(i,11) = 0 then AcctAge = .;
+11             Age     = 16 + mod(i*13,79);
+12             if mod(i,9) = 0 then Age = .;
+13             Income  = 1 + mod(i*17,126);
+14             if mod(i,7) = 0 then Income = .;
+15             CRScore = 510 + mod(i*29,310);
+16             NSF     = (mod(i,12) = 0);
+17             LOC     = (mod(i,4) = 0);
+18             MTG     = (mod(i,6) = 0);
+19             CC      = (mod(i,3) ne 0);
+20             if mod(i,10) = 0 then CC = .;
+21             CCPurc  = mod(i,6);
+22             Teller  = mod(i*3,22);
+23             Checks  = mod(i*5,50);
+24             Branch  = cats('B', put(mod(i,8)+1,1.));
+25             output;
+26           end;
+27           drop i;
+28         run;
+NOTE: DATA WORK.BANKCUSTOMER
+
+
+NOTE: The data set WORK.BANKCUSTOMER has 80 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+29
+30         PROC CONTENTS DATA = Bankcustomer;
+31         run;
+NOTE: PROC CONTENTS data=WORK.BANKCUSTOMER
+
+32
+33         /* OR */
+34         PROC CONTENTS DATA = Bankcustomer OUT= Bankcustomer_VARIABLES;
+35         RUN;
+NOTE: PROC CONTENTS data=WORK.BANKCUSTOMER
+
+NOTE: The data set WORK.BANKCUSTOMER_VARIABLES has 13 observations and 41 variables.
+36
+37         PROC CONTENTS DATA = Bankcustomer VARNUM SHORT;
+38         RUN;
+NOTE: PROC CONTENTS data=WORK.BANKCUSTOMER
+
+39
+40         PROC PRINT DATA = Bankcustomer (OBS=100);
+41         RUN;
+NOTE: PROC PRINT data=WORK.BANKCUSTOMER
+
+
+NOTE: There were 80 observations read from the data set WORK.BANKCUSTOMER.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+42
+43         /*CHECK and DROP DUPLICATE OBSERVATION IF EXIST IN THE DATA SET */
+44         TITLE " DUPLICATE VALUES IN THE DATASET";
+45
+46         PROC SORT DATA=Bankcustomer  OUT=Bankcustomer NODUPKEY;
+47          BY _ALL_;
+48         RUN;
+NOTE: PROC SORT data=WORK.BANKCUSTOMER
+
+NOTE: There were 80 observations read from the data set WORK.BANKCUSTOMER.
+NOTE: 0 observations with duplicate key values were deleted.
+NOTE: The data set WORK.BANKCUSTOMER has 80 observations and 13 variables.
+NOTE: PROC SORT statement used.
+49
+50
+51         PROC SQL;
+52         CREATE TABLE  Bankcustomer_variables As
+53         SELECT DDA,
+54                AcctAge, Age,Income, CRScore,
+55         	   NSF, LOC, MTG, CC, CCPurc,
+56         	   Teller, checks,Branch
+57         	   FROM Bankcustomer
+58         	   ;
+59         	   QUIT;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.BANKCUSTOMER_VARIABLES created, with 80 rows and 13 columns.
+NOTE: PROC SQL statement used.
+60
+61         PROC MEANS DATA =Bankcustomer_variables MAXDEC=2;* proc means do summarization ( univariate) for all numeric variables;
+62         RUN;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+63
+64         /* OR*/
+65         PROC MEANS DATA=Bankcustomer_variables ;
+66         output out=data_summary;
+67         Run;
+NOTE: PROC MEANS
+NOTE: Output dataset WORK.DATA_SUMMARY has 5 observations and 15 variables.
+NOTE: PROC MEANS statement used.
+68         proc print data=data_summary;run;
+NOTE: PROC PRINT data=WORK.DATA_SUMMARY
+
+
+NOTE: There were 5 observations read from the data set WORK.DATA_SUMMARY.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+69
+70         /* 3.1. FIVE NUMBER SUMMARY OF THE CONTINOUS VARIABLES */
+71          PROC MEANS DATA = Bankcustomer_variables MAXDEC=2 N NMISS MIN MEDIAN MAX STD CV CLM;
+72          var AcctAge Age Income CRScore;
+73         RUN;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+74
+75         PROC FREQ DATA = Bankcustomer_variables;
+76          TABLE DDA;
+77         RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+78
