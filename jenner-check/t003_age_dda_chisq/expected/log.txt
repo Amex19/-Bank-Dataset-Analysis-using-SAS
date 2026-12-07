@@ -1,0 +1,100 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Sample rows standing in for Bank.Bankcustomer (the original reads it through
+4             libname Bank on a local Windows path). Same variable names as the project. */
+5          data Bankcustomer;
+6            length Branch $3;
+7            do i = 1 to 80;
+8              DDA     = (mod(i*i+3*i,7) ne 0 or mod(i,4) = 1);
+9              AcctAge = round(0.3 + mod(i*7,185)/10, 0.1);
+10             if mod(i,11) = 0 then AcctAge = .;
+11             Age     = 16 + mod(i*13,79);
+12             if mod(i,9) = 0 then Age = .;
+13             Income  = 1 + mod(i*17,126);
+14             if mod(i,7) = 0 then Income = .;
+15             CRScore = 510 + mod(i*29,310);
+16             NSF     = (mod(i,12) = 0);
+17             LOC     = (mod(i,4) = 0);
+18             MTG     = (mod(i,6) = 0);
+19             CC      = (mod(i,3) ne 0);
+20             if mod(i,10) = 0 then CC = .;
+21             CCPurc  = mod(i,6);
+22             Teller  = mod(i*3,22);
+23             Checks  = mod(i*5,50);
+24             Branch  = cats('B', put(mod(i,8)+1,1.));
+25             output;
+26           end;
+27           drop i;
+28         run;
+NOTE: DATA WORK.BANKCUSTOMER
+
+
+NOTE: The data set WORK.BANKCUSTOMER has 80 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+29
+30         PROC SQL;
+31         CREATE TABLE  Bankcustomer_variables As
+32         SELECT DDA,
+33                AcctAge, Age,Income, CRScore,
+34         	   NSF, LOC, MTG, CC, CCPurc,
+35         	   Teller, checks,Branch
+36         	   FROM Bankcustomer
+37         	   ;
+38         	   QUIT;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.BANKCUSTOMER_VARIABLES created, with 80 rows and 13 columns.
+NOTE: PROC SQL statement used.
+39
+40         PROC STDIZE DATA = Bankcustomer_variables OUT= Bankcustomer_var_replaced METHOD= MEAN REPONLY;
+41          VAR Age;
+42         RUN;
+NOTE: PROC STDIZE data=WORK.BANKCUSTOMER_VARIABLES
+
+NOTE: PROC STDIZE: Wrote 80 rows to WORK.BANKCUSTOMER_VAR_REPLACED
+43
+44         PROC FORMAT;
+45          VALUE AgeG  LOW - 15 ='BELOW RANGE'
+46          			 16- 94 = 'WITHIN RAGNE'
+47         			 95- HIGH = 'ABOVE RANGE';
+48          VALUE CRS  LOW - 508 = 'BELOW SCORE RATE'
+49          	         509-820 = 'WITHIN RAGE'
+50         			 821- HIGH = 'ABOVE RANGE';
+51         RUN;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT AgeG defined (3 ranges).
+NOTE: FORMAT CRS defined (3 ranges).
+52
+53         PROC FORMAT;
+54          VALUE Agc  Low- 34="< 34"
+55                    35-55 = "35-45"
+56         		   56-74 = '56-74'
+57         		   74-94 = '74-94'
+58                    	 ;
+59         RUN;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT Agc defined (4 ranges).
+60
+61         PROC FORMAT;
+62          VALUE DD
+63                     1= 'Active Customers'
+64                     0='Inactive Customers '
+65         			 ;
+66         RUN;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT DD defined (2 ranges).
+67
+68         PROC FREQ DATA = Bankcustomer_var_replaced;
+69          TABLE DDA * Age/CHISQ NOROW NOCOL;
+70          FORMAT Age Agc. ;
+71          FORMAT DDA DD. ;
+72         RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+73

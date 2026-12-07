@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_profile_means_freq",
+  "source_file": "AMARE SAS_PROJECT.sas",
+  "source_blob_sha": "d99e7edfe2c4a63cf627dd94b942cd464462ece7",
+  "source_commit": "82a7212b0d6d5632b6450c867a82aff45536c87c",
+  "notes": "Statements copied unchanged from the project script; a small generated Bankcustomer sample replaces the libname Bank data."
+}

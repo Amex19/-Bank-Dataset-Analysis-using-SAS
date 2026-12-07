@@ -1,0 +1,35 @@
+                                                   The Jenner System                06:14 Monday, December 7, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                  Table of DDA by Age
+
+                            DDA                 Age
+
+                            Frequency          |
+                            Percent            |< 34    |35-45   |56-74   |74-94   |  Total
+                            -------------------+--------+--------+--------+--------+
+                            Inactive Customers |      4 |      5 |      4 |      4 |     17
+                                               |   5.00 |   6.25 |   5.00 |   5.00 |  21.25
+                            -------------------+--------+--------+--------+--------+
+                            Active Customers   |     16 |     20 |     15 |     12 |     63
+                                               |  20.00 |  25.00 |  18.75 |  15.00 |  78.75
+                            -------------------+--------+--------+--------+--------+
+                            Total                    20       25       19       16       80
+                                                  25.00    31.25    23.75    20.00   100.00
+
+                                           Statistics for Table of DDA by Age
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      0.1769    0.9812
+                                 Likelihood Ratio Chi-Square    3      0.1723    0.9819
+                                 Mantel-Haenszel Chi-Square     1      0.1290    0.7195
+                                 Phi Coefficient                       0.0470
+                                 Contingency Coefficient               0.0470
+                                 Cramer's V                            0.0470
+
+            WARNING: 38% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 80
+

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-07T06:14:30.021128Z",
+  "_captured_run_id": "r_a99da174eb89463aa7227b0212539b54",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.BANKCUSTOMER has 80 observations and 13 variables.",
+    "NOTE: Output dataset WORK.ACCTAGE_1 has 1 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
